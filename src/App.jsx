@@ -1,12 +1,17 @@
-import React from 'react'
-import CreatePlan from './components/CreatePlan'
+import React from 'react';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import CreateTrip from './pages/CreateTrip';
+import ItineraryView from './pages/ItineraryView';
 
-const App = () => {
+function App() {
   return (
-    <div>
-      <CreatePlan />
-    </div>
-  )
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<CreateTrip />} />
+        <Route path="/itinerary" element={<ItineraryView />} />
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
