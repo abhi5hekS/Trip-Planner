@@ -18,7 +18,7 @@ const Navbar = () => {
       </Link>
 
       <div className="flex gap-6">
-        <Link to="/" className="text-sm font-medium text-slate-500 hover:text-blue-600 transition-colors">Explore</Link>
+        <Link to="/explore" className="text-sm font-medium text-slate-500 hover:text-blue-600 transition-colors">Explore</Link>
         <Link to="/my-trips" className="text-sm font-medium text-slate-500 hover:text-blue-600 transition-colors">My Trips</Link>
       </div>
     </nav>
