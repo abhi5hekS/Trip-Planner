@@ -1,16 +1,71 @@
-# React + Vite
+# ✈️ AI Trip Planner
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered travel planner built with **React**, **Vite**, and **Tailwind CSS**. It uses the **Groq AI API** to generate personalized travel itineraries from simple user prompts.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🤖 AI-generated travel itineraries
+- 📅 Day-wise trip planning
+- ✏️ Drag-and-drop itinerary editing
+- 📱 Responsive design
+- ⚡ Fast performance with Vite
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
+- Groq AI API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/ai-trip-planner.git
+cd ai-trip-planner
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create a **`.env.local`** file in the project root and add your Groq API key:
+
+```env
+VITE_GROQ_API_KEY=gsk_your_actual_groq_api_key_here
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open **http://localhost:5173** in your browser.
+
+---
+
+## 📁 Project Structure
+
+```
+ai-trip-planner/
+├── public/
+├── src/
+├── .env.local
+├── package.json
+└── README.md
+```
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
