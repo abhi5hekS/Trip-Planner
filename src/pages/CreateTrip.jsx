@@ -19,6 +19,24 @@ const CreateTrip = () => {
 
     try {
       const data = await generateItinerary(description);
+
+      // Create a clean payload structure matching what your MyTrips dashboard expects
+      const newTrip = {
+        id: `trip_${Date.now()}`, // Unique identity string
+        dateCreated: new Date().toLocaleDateString('en-US', {
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric'
+        }),
+        userPrompt: description,
+        itineraryData: data
+      };
+
+      // Retrieve previous session arrays, inject the new card, and overwrite back to localStorage
+      const existingTrips = JSON.parse(localStorage.getItem('my_saved_trips')) || [];
+      existingTrips.unshift(newTrip); // Adds the newest trip immediately to the top of your list
+      localStorage.setItem('my_saved_trips', JSON.stringify(existingTrips));
+
       // Seamlessly pass data into React Router history stack state
       navigate('/itinerary', { state: { itineraryData: data, userPrompt: description } });
     } catch (err) {
